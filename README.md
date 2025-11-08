@@ -1,15 +1,6 @@
 ### はい！Jirattanunです‼🕯️ 
 
 - 💻 I am currently work as a **Student** at **FIBO KMUTT**
-- ⌨️ My main language is **C++**, **Python**, **arduino** and **LabView**. 
-- 🤖 Currently studying ROS.
-
-### My fact
-
-- 😄 I'm Thai you can call me **Tien**!!
-- 🎏 My dream is to work as **robotic system engineer**.
-- 💬 I can speak japanese a little bit. 
-- ✨ I'm 19
 
 ### My social media
 
