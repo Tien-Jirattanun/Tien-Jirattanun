@@ -32,15 +32,36 @@ name:       Jirattanun Leeudomwong
 education:  Institute of Field Robotics (FIBO), KMUTT — Bangkok, Thailand
 position:   Research Engineer Intern @ NARIT (ILRS)
 interests:
+  - Space Robotics
+  - Orbital Mechanics
   - Guidance, Navigation & Control (GNC)
-  - Astro Robotics
-  - Mobile Robotics
-  - Robotics Manipulator
 motto:      "The only way to learn is to live"
 ```
 
 - <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Telescope.png" width="22" alt="telescope"/> Currently working on **Hardware-in-the-Loop testing of an ADCS module**
 - <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Animals/Seedling.png" width="22" alt="seedling"/> Currently learning **Modern Control**, **Orbital Mechanics**, and **Robotics for Space Applications**
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0B1026,50:1E3A8A,100:F97316&height=3" alt="divider"/>
+
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Rocket.png" width="30" alt="rocket"/> Mission Log — Featured Project
+
+<table>
+  <tr>
+    <td width="36%" valign="middle">
+      <a href="https://github.com/ilrs-narit/Attitude-Control-Hardware-In-Loop"><img width="100%" src="https://raw.githubusercontent.com/ilrs-narit/Attitude-Control-Hardware-In-Loop/main/Image/SideView.png" alt="Side view of the attitude control testbed on its air bearing stand"/></a>
+    </td>
+    <td width="64%" valign="middle">
+      <h3>🛰️ Attitude Control Hardware-in-the-Loop</h3>
+      <p>Satellite attitude control testbed on an air bearing, developed with the ILRS laboratory team at NARIT. Contributed as a GNC Research Intern.</p>
+      <ul>
+        <li><b>Actuation:</b> four reaction wheels in a pyramid configuration</li>
+        <li><b>Controllers:</b> PD, LQR, MPC, explicit MPC, SDRE, NMPC</li>
+        <li><b>Tests:</b> wheel failure and THEOS-2 pass replay</li>
+      </ul>
+      <p><a href="https://github.com/ilrs-narit/Attitude-Control-Hardware-In-Loop"><b>Repository</b></a> • <a href="https://youtu.be/IXrE8qVf9-I"><b>Demo video</b></a></p>
+    </td>
+  </tr>
+</table>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0B1026,50:1E3A8A,100:F97316&height=3" alt="divider"/>
 
