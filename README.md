@@ -32,9 +32,10 @@ name:       Jirattanun Leeudomwong
 education:  Institute of Field Robotics (FIBO), KMUTT — Bangkok, Thailand
 position:   Research Engineer Intern @ NARIT (ILRS)
 interests:
-  - Space Robotics
-  - Orbital Mechanics
   - Guidance, Navigation & Control (GNC)
+  - Astro Robotics
+  - Mobile Robotics
+  - Robotics Manipulator
 motto:      "The only way to learn is to live"
 ```
 
